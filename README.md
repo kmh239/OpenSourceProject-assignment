@@ -66,7 +66,7 @@ python inference.py --data-dir ./images --model mobilenetv3_large_100 --pretrain
 ```
 
 <img width="1410" height="1614" alt="5" src="https://github.com/user-attachments/assets/dcae5a49-ffdd-4e4a-9eac-7bac43ef7f79" />
-
+<img width="1394" height="1588" alt="6" src="https://github.com/user-attachments/assets/52656ec8-190e-439c-9293-78400713b802" />
 
 *그림 5. `mobilenetv3_large_100` 모델을 불러오고 이미지 분류 결과를 출력한 화면이다.*
 
@@ -76,8 +76,7 @@ python inference.py --data-dir ./images --model mobilenetv3_large_100 --pretrain
 
 | 입력 파일 | 1순위 예측 | 예측 확률 |
 | --- | --- | ---: |
-| <img width="502" height="610" alt="images1" src="https://github.com/user-attachments/assets/5cc08d2b-67a0-4ea0-ab20-8732f141bdd6" />
- | 얼룩말 (`zebra`) | 89.63% |
+| <img width="502" height="610" alt="images1" src="https://github.com/user-attachments/assets/5cc08d2b-67a0-4ea0-ab20-8732f141bdd6" />| 얼룩말 (`zebra`) | 89.63% |
 | <img width="485" height="412" alt="images2" src="https://github.com/user-attachments/assets/e4327221-0671-4b31-b2ce-7bf8f64a4d82" />
 | 사모예드 (`Samoyed`) | 75.91% |
 | <img width="451" height="679" alt="images3" src="https://github.com/user-attachments/assets/3082f0f8-94a7-469d-87c5-9e1912e50942" />
@@ -88,7 +87,7 @@ python inference.py --data-dir ./images --model mobilenetv3_large_100 --pretrain
  | 자이언트판다 (`giant panda`) | 91.56% |
 
 
-<img width="1394" height="1588" alt="6" src="https://github.com/user-attachments/assets/52656ec8-190e-439c-9293-78400713b802" />
+
 
 
 ## 결과 고찰
