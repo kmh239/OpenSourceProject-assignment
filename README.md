@@ -19,7 +19,8 @@ conda create -n assignment python=3.12
 conda activate assignment
 ```
 
-<img src="screenshots/1.png" alt="assignment 가상환경 생성과 활성화 화면" width="600">
+<img width="1398" height="1138" alt="1" src="https://github.com/user-attachments/assets/c1a78c2d-87c3-40df-b790-6955172e0f0f" />
+
 
 *그림 1. `assignment` 가상환경을 생성하고 활성화한 화면이다.*
 
