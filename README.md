@@ -33,7 +33,8 @@ git clone https://github.com/huggingface/pytorch-image-models.git
 cd pytorch-image-models
 ```
 
-<img src="screenshots/2.png" alt="PyTorch Image Models 저장소 복제 화면" width="600">
+<img width="1380" height="516" alt="2" src="https://github.com/user-attachments/assets/bc8e72cf-0227-492b-b52f-bd909707aae3" />
+
 
 *그림 2. 원본 저장소를 복제하고 프로젝트 폴더로 이동한 화면이다.*
 
@@ -47,11 +48,12 @@ mkdir images
 pip install pandas
 ```
 
-<img src="screenshots/3.png" alt="requirements.txt의 패키지를 설치하는 화면" width="600">
+<img width="1380" height="944" alt="3" src="https://github.com/user-attachments/assets/f21c3720-008b-4b5c-a5f5-40eb0d4266ad" />
+
 
 *그림 3. `requirements.txt`를 기준으로 패키지를 설치하는 화면이다.*
 
-<img src="screenshots/4.png" alt="images 폴더 생성 및 pandas 설치 화면" width="600">
+<img width="1386" height="696" alt="4" src="https://github.com/user-attachments/assets/9f342857-8f8c-47ad-9da9-0c1c4cfcfe7b" />
 
 *그림 4. 입력 이미지 폴더를 생성하고 `pandas` 설치를 완료한 화면이다.*
 
@@ -63,7 +65,8 @@ pip install pandas
 python inference.py --data-dir ./images --model mobilenetv3_large_100 --pretrained --device cpu --topk 5 --workers 0 --batch-size 1
 ```
 
-<img src="screenshots/5.png" alt="MobileNetV3 모델 생성과 이미지 분류 결과 앞부분" width="600">
+<img width="1410" height="1614" alt="5" src="https://github.com/user-attachments/assets/dcae5a49-ffdd-4e4a-9eac-7bac43ef7f79" />
+
 
 *그림 5. `mobilenetv3_large_100` 모델을 불러오고 이미지 분류 결과를 출력한 화면이다.*
 
@@ -73,15 +76,21 @@ python inference.py --data-dir ./images --model mobilenetv3_large_100 --pretrain
 
 | 입력 파일 | 1순위 예측 | 예측 확률 |
 | --- | --- | ---: |
-| `images1.jpeg` | 얼룩말 (`zebra`) | 89.63% |
-| `images2.jpeg` | 사모예드 (`Samoyed`) | 75.91% |
-| `images3.jpeg` | 레서판다 (`lesser panda`) | 95.90% |
-| `images4.jpeg` | 호랑이 (`tiger`) | 79.49% |
-| `images5.jpeg` | 자이언트판다 (`giant panda`) | 91.56% |
+| <img width="502" height="610" alt="images1" src="https://github.com/user-attachments/assets/5cc08d2b-67a0-4ea0-ab20-8732f141bdd6" />
+ | 얼룩말 (`zebra`) | 89.63% |
+| <img width="485" height="412" alt="images2" src="https://github.com/user-attachments/assets/e4327221-0671-4b31-b2ce-7bf8f64a4d82" />
+| 사모예드 (`Samoyed`) | 75.91% |
+| <img width="451" height="679" alt="images3" src="https://github.com/user-attachments/assets/3082f0f8-94a7-469d-87c5-9e1912e50942" />
+ | 레서판다 (`lesser panda`) | 95.90% |
+| <img width="365" height="261" alt="images4" src="https://github.com/user-attachments/assets/a3a7a4d2-4e99-4b3e-bf83-062b43102d8c" />
+ | 호랑이 (`tiger`) | 79.49% |
+| <img width="639" height="452" alt="images5" src="https://github.com/user-attachments/assets/7323589e-7871-4670-9575-d5fdc4a510e7" />
+ | 자이언트판다 (`giant panda`) | 91.56% |
 
 <img src="screenshots/6.png" alt="레서판다와 호랑이, 자이언트판다의 분류 결과 화면" width="600">
 
-*그림 6. `images3.jpeg`부터 `images5.jpeg`까지의 분류 결과를 확인한 화면이다.*
+<img width="1394" height="1588" alt="6" src="https://github.com/user-attachments/assets/52656ec8-190e-439c-9293-78400713b802" />
+
 
 ## 결과 고찰
 
