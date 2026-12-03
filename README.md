@@ -76,15 +76,15 @@ python inference.py --data-dir ./images --model mobilenetv3_large_100 --pretrain
 
 | 입력 파일 | 1순위 예측 | 예측 확률 |
 | --- | --- | ---: |
-| <img width="502" height="610" alt="images1" src="https://github.com/user-attachments/assets/5cc08d2b-67a0-4ea0-ab20-8732f141bdd6" />| 얼룩말 (`zebra`) | 89.63% |
-| <img width="485" height="412" alt="images2" src="https://github.com/user-attachments/assets/e4327221-0671-4b31-b2ce-7bf8f64a4d82" />
-| 사모예드 (`Samoyed`) | 75.91% |
-| <img width="451" height="679" alt="images3" src="https://github.com/user-attachments/assets/3082f0f8-94a7-469d-87c5-9e1912e50942" />
- | 레서판다 (`lesser panda`) | 95.90% |
-| <img width="365" height="261" alt="images4" src="https://github.com/user-attachments/assets/a3a7a4d2-4e99-4b3e-bf83-062b43102d8c" />
- | 호랑이 (`tiger`) | 79.49% |
-| <img width="639" height="452" alt="images5" src="https://github.com/user-attachments/assets/7323589e-7871-4670-9575-d5fdc4a510e7" />
- | 자이언트판다 (`giant panda`) | 91.56% |
+| <img width="502" height="610" alt="images1" src="https://github.com/user-attachments/assets/5cc08d2b-67a0-4ea0-ab20-8732f141bdd6" /> | 얼룩말 (`zebra`) | 89.63% |
+| <img width="485" height="412" alt="images2" src="https://github.com/user-attachments/assets/e4327221-0671-4b31-b2ce-7bf8f64a4d82" /> | 사모예드 (`Samoyed`) | 75.91% |
+
+| <img width="451" height="679" alt="images3" src="https://github.com/user-attachments/assets/3082f0f8-94a7-469d-87c5-9e1912e50942" /> | 레서판다 (`lesser panda`) | 95.90% |
+
+| <img width="365" height="261" alt="images4" src="https://github.com/user-attachments/assets/a3a7a4d2-4e99-4b3e-bf83-062b43102d8c" /> | 호랑이 (`tiger`) | 79.49% |
+
+| <img width="639" height="452" alt="images5" src="https://github.com/user-attachments/assets/7323589e-7871-4670-9575-d5fdc4a510e7" /> | 자이언트판다 (`giant panda`) | 91.56% |
+
 
 
 
