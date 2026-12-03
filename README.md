@@ -87,7 +87,6 @@ python inference.py --data-dir ./images --model mobilenetv3_large_100 --pretrain
 | <img width="639" height="452" alt="images5" src="https://github.com/user-attachments/assets/7323589e-7871-4670-9575-d5fdc4a510e7" />
  | 자이언트판다 (`giant panda`) | 91.56% |
 
-<img src="screenshots/6.png" alt="레서판다와 호랑이, 자이언트판다의 분류 결과 화면" width="600">
 
 <img width="1394" height="1588" alt="6" src="https://github.com/user-attachments/assets/52656ec8-190e-439c-9293-78400713b802" />
 
